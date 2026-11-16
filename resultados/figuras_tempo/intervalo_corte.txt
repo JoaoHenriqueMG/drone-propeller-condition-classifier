@@ -1,0 +1,5 @@
+Intervalo de corte utilizado em todos os gráficos ampliados
+Início: 46.282494 s
+Fim: 46.482494 s
+Duração: 0.200000 s
+Semente aleatória: 42

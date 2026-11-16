@@ -1,0 +1,5 @@
+﻿condicao,arquivo,n_amostras,fs_hz,duracao_s,tempo_inicial_s,tempo_final_s,valores_nan,valores_inf,mesmo_tamanho,tempo_crescente,passo_consistente,status
+Saudável,F0_SV0_SP3_C1_R1.mat,600000,10000.0,60.0,0.0,59.999900000000004,0,0,True,True,True,Aprovado
+Defeito F1,F1_SV3_SP3_C1.mat,600000,10000.0,60.0,0.0,59.999900000000004,0,0,True,True,True,Aprovado
+Defeito F2,F2_SV3_SP3_C1.mat,600000,10000.0,60.0,0.0,59.999900000000004,0,0,True,True,True,Aprovado
+Defeito F3,F3_SV3_SP3_C1.mat,600000,10000.0,60.0,0.0,59.999900000000004,0,0,True,True,True,Aprovado
