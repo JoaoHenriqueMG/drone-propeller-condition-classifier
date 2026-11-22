@@ -249,9 +249,9 @@ A análise espectral utiliza a Transformada Discreta de Fourier, calculada pela 
 
 A DFT é definida por:
 
-\[
+$$
 X[k]=\sum_{n=0}^{N-1}x[n]e^{-j2\pi kn/N}
-\]
+$$
 
 Na análise principal, a componente média é removida antes do cálculo da FFT, utilizando-se uma janela retangular.
 
@@ -279,9 +279,9 @@ Também são explorados espectros de magnitude e representações tempo-frequên
 
 A resolução da grade de frequências está relacionada à duração da janela:
 
-\[
+$$
 \Delta f=\frac{f_s}{N}=\frac{1}{T}
-\]
+$$
 
 Para uma taxa de 10.000 Hz:
 
@@ -300,9 +300,9 @@ O fenômeno de aliasing é investigado por meio da redução da frequência de a
 
 A nova frequência de Nyquist passa a ser:
 
-\[
+$$
 f_N=\frac{500}{2}=250\ \text{Hz}
-\]
+$$
 
 São comparadas duas estratégias:
 
@@ -321,13 +321,13 @@ A análise investiga tanto informações complementares quanto redundâncias.
 
 Entre as verificações matemáticas realizadas estão:
 
-\[
+$$
 P=x_{\mathrm{RMS}}^2
-\]
+$$
 
-\[
+$$
 x_{\mathrm{RMS}}^2=\sigma^2+\mu^2
-\]
+$$
 
 Também é realizada uma verificação da identidade de Parseval, relacionando a potência do sinal centrado à soma das potências de seus componentes espectrais.
 
