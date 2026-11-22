@@ -146,7 +146,7 @@ Diferentemente do fluxo de scripts, o notebook reúne o processamento em uma seq
 
 O notebook recalcula as características diretamente a partir dos arquivos `.mat`. Portanto, **não depende dos CSVs intermediários produzidos pelos scripts de `src/`** para realizar sua análise principal.
 
-Os arquivos CSV existentes na pasta `notebook/` podem ser utilizados para consultar resultados previamente exportados sem necessariamente reexecutar todo o processamento.
+Os arquivos CSV existentes na pasta `resultados_notebook/` podem ser utilizados para consultar resultados previamente exportados sem necessariamente reexecutar todo o processamento.
 
 ### 3.5. Relatório parcial
 
@@ -155,8 +155,6 @@ O documento localizado na raiz do repositório apresenta formalmente a metodolog
 O relatório foi elaborado em LaTeX e organizado de acordo com os requisitos da disciplina.
 
 Enquanto os códigos permitem reproduzir os cálculos, o relatório concentra a fundamentação científica e a interpretação dos resultados mais relevantes.
-
----
 
 ## 4. Diferenças entre `src/` e `notebook/`
 
@@ -172,28 +170,6 @@ Embora utilizem a mesma base experimental e compartilhem os fundamentos matemát
 | Explicações | Principalmente no código | Código, equações e interpretações em Markdown |
 | Depuração | Facilita testar etapas isoladamente | Facilita acompanhar o fluxo completo |
 | Aplicação | Desenvolvimento e manutenção das rotinas | Documentação e demonstração da primeira entrega |
-
-### Os resultados devem ser iguais?
-
-**Sim, quando são utilizados os mesmos registros, parâmetros e métodos de cálculo.**
-
-O notebook preserva as principais convenções utilizadas pela equipe, incluindo o janelamento de 1 segundo, a FFT retangular principal e a divisão do espectro em três bandas.
-
-Os resultados temporais e espectrais principais foram recalculados e conferidos com as tabelas anteriormente produzidas.
-
-Diferenças residuais podem ocorrer devido ao arredondamento numérico ou à precisão de exportação dos arquivos CSV.
-
-Entretanto, algumas análises complementares utilizam metodologias específicas, como o emprego da janela de Hann. Nesses casos, diferenças nos valores de características espectrais são esperadas e não representam necessariamente erros.
-
-### Por que manter os dois formatos?
-
-Os scripts e o notebook são complementares.
-
-Os scripts permitem trabalhar diretamente sobre operações individuais e preservar resultados intermediários detalhados. O notebook torna a análise completa mais acessível, documentada e reproduzível.
-
-Assim, o notebook **não substitui integralmente a pasta `src/`**, e a pasta `resultados/` não deve ser confundida com as saídas consolidadas do notebook.
-
----
 
 ## 5. Metodologia experimental
 
@@ -245,25 +221,25 @@ Para cada janela, são extraídas sete características principais:
 | Pico a pico | Diferença entre o maior e o menor valor |
 | Fator de crista | Relação entre pico absoluto e RMS |
 
-Para um sinal discreto com \(N\) amostras:
+Para um sinal discreto com $N$ amostras:
 
 **Valor RMS**
 
-\[
-x_{\mathrm{RMS}}=\sqrt{\frac{1}{N}\sum_{n=0}^{N-1}x[n]^2}
-\]
+$$
+x_{\mathrm{RMS}} = \sqrt{\frac{1}{N}\sum_{n=0}^{N-1}x[n]^2}
+$$
 
 **Potência média**
 
-\[
-P=\frac{1}{N}\sum_{n=0}^{N-1}x[n]^2
-\]
+$$
+P = \frac{1}{N}\sum_{n=0}^{N-1}x[n]^2
+$$
 
 Consequentemente:
 
-\[
-P=x_{\mathrm{RMS}}^2
-\]
+$$
+P = x_{\mathrm{RMS}}^2
+$$
 
 Essa relação evidencia uma redundância matemática entre duas características frequentemente utilizadas em análise de vibrações.
 
