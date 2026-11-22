@@ -22,7 +22,17 @@ resultados = []
 for _, registro in indice.iterrows():
 
     # Localizar a janela correspondente
-    caminho = Path(registro["caminho_janela"])
+    # O índice anterior pode ter sido produzido no Windows. A pasta
+    # física sempre é reconstruída a partir da origem, caso necessário.
+    caminho = Path(str(registro["caminho_janela"]).replace("\\", "/"))
+    if not caminho.is_file():
+        caminho = (
+            PASTA_JANELAS
+            / Path(registro["arquivo_origem"]).stem
+            / registro["arquivo_janela"]
+        )
+    if not caminho.is_file():
+        raise FileNotFoundError(f"Janela não encontrada: {caminho}")
 
     # Ler as amostras da janela
     df_janela = pd.read_csv(caminho)

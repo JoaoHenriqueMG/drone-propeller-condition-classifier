@@ -267,9 +267,17 @@ def analisar_sinal(x, condicao, arquivo_origem):
 
     plt.close(fig)
 
+    # Comparação adicional na banda passante (até 200 Hz),
+    # evitando atribuir ao filtro erro esperado na região de transição.
+    faixa_passante = f_referencia <= 200
+    rmse_sem = float(np.sqrt(np.mean(diferenca_sem**2)))
+    rmse_com = float(np.sqrt(np.mean(diferenca_com**2)))
+    rmse_sem_passante = float(np.sqrt(np.mean(diferenca_sem[faixa_passante]**2)))
+    rmse_com_passante = float(np.sqrt(np.mean(diferenca_com[faixa_passante]**2)))
+
     # ======================================
     # RESUMO DO EXPERIMENTO
-    # ======================================
+    # =====================================
 
     return {
         "condicao": condicao,
@@ -287,7 +295,11 @@ def analisar_sinal(x, condicao, arquivo_origem):
         "delta_f_original": FS_ORIGINAL/len(x),
         "delta_f_reduzido": FS_NOVA/len(x_sem),
         "diferenca_media_sem_filtro": np.mean(diferenca_sem),
-        "diferenca_media_com_filtro": np.mean(diferenca_com)
+        "diferenca_media_com_filtro": np.mean(diferenca_com),
+        "rmse_sem_filtro": rmse_sem,
+        "rmse_com_filtro": rmse_com,
+        "rmse_passante_sem_filtro": rmse_sem_passante,
+        "rmse_passante_com_filtro": rmse_com_passante
     }
 
 
