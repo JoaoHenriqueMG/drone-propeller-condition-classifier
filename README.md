@@ -2,7 +2,7 @@
 
 **Análise de sinais de vibração de drones nos domínios do tempo e da frequência**
 
-Projeto desenvolvido para a disciplina de **Sinais e Sistemas (CIN0020)**, do Centro de Informática da Universidade Federal de Pernambuco (UFPE), no período letivo 2026.2.
+Projeto desenvolvido para a disciplina de **Sinais e Sistemas (CIN0020)**, do Centro de Informática da Universidade Federal de Pernambuco (UFPE).
 
 ## 1. Sobre o projeto
 
@@ -619,7 +619,7 @@ Essas atividades representam a continuidade planejada e não devem ser confundid
 
 ## 11. Referências
 
-**Universidade Federal de Pernambuco.** Projeto de Sinais e Sistemas — CIN0020, semestre 2026.2. Documento de orientação da disciplina.
+**Universidade Federal de Pernambuco.** Projeto de Sinais e Sistemas — CIN0020. Documento de orientação da disciplina.
 
 **DronePropB — Ground Testing Dataset for Commercial Drones with Defective Propellers.** Mendeley Data, versão 1.
 
