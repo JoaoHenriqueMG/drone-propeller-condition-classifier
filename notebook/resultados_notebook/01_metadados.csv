@@ -1,0 +1,5 @@
+condicao,arquivo_origem,identificador_F,sensor,eixo,unidade,fs_hz,n_amostras,duracao_s,inicio_s,fim_amostrado_s,min_amplitude,max_amplitude
+Saudavel,F0_SV0_SP3_C1_R1.mat,0,AccData — acelerômetro externo (1 canal),Não especificado no canal,A confirmar na documentação,10000.0,600000,60.0,0.0,59.999900000000004,-1.186446793959476,1.2121083481470123
+F1,F1_SV3_SP3_C1.mat,1,AccData — acelerômetro externo (1 canal),Não especificado no canal,A confirmar na documentação,10000.0,600000,60.0,0.0,59.999900000000004,-1.9263585095759481,1.9523399564204738
+F2,F2_SV3_SP3_C1.mat,2,AccData — acelerômetro externo (1 canal),Não especificado no canal,A confirmar na documentação,10000.0,600000,60.0,0.0,59.999900000000004,-1.0226617535809055,0.9785867085447535
+F3,F3_SV3_SP3_C1.mat,3,AccData — acelerômetro externo (1 canal),Não especificado no canal,A confirmar na documentação,10000.0,600000,60.0,0.0,59.999900000000004,-1.1119118048809469,1.0166539347264916
