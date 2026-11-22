@@ -48,7 +48,7 @@ drone-propeller-condition-classifier/
 │
 ├── notebook/
 │   ├── *.ipynb                 # Análise integrada da primeira entrega
-│   └── *.csv                   # Resumos e resultados exportados
+│   └── resultados_notebook/    # Resumos e resultados exportados
 │
 ├── resultados/
 │   └── ...                     # CSVs, janelas, espectros e gráficos
@@ -61,7 +61,7 @@ drone-propeller-condition-classifier/
 └── Relatório Parcial - Análise de Sinais de Vibração...
 ```
 
-A pasta `resultados_notebook/` também pode ser criada durante a execução do notebook. Sua localização depende do diretório de trabalho configurado no ambiente Jupyter.
+A pasta `resultados_notebook/` foi criada durante a execução do notebook.
 
 ### 3.1. `DronePropB Ground Testing Dataset/`
 
