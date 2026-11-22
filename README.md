@@ -350,8 +350,6 @@ A investigação considera medidas de dispersão e separação descritiva, inclu
 
 Nessa investigação, utiliza-se periodograma com janela de Hann. Seus resultados devem ser interpretados considerando essa diferença em relação à FFT retangular principal.
 
----
-
 ## 6. Resultados principais
 
 A tabela a seguir apresenta médias das características obtidas nas 60 janelas de cada registro, considerando a configuração SP3/C1 selecionada.
@@ -374,8 +372,6 @@ Por outro lado, F2 e F3 possuem centroides e entropias espectrais maiores, indic
 Esses resultados sugerem que **características temporais e espectrais fornecem informações complementares** para descrever as condições investigadas.
 
 As conclusões são válidas para os registros analisados e não devem ser generalizadas automaticamente para diferentes velocidades, configurações ou aquisições independentes.
-
----
 
 ## 7. Como executar o projeto
 
@@ -495,8 +491,6 @@ Ao executar scripts separadamente, verifique os caminhos de entrada e saída def
 
 Para reproduzir integralmente a primeira entrega em uma única execução, recomenda-se utilizar o notebook.
 
----
-
 ## 8. Organização dos arquivos gerados pelo notebook
 
 O notebook exporta os resultados de acordo com a etapa da análise.
@@ -542,8 +536,6 @@ Esses arquivos representam resultados recalculados no fluxo integrado.
 
 Por isso, a pasta `resultados_notebook/` não é uma cópia exata de `resultados/`. Parte do conteúdo é equivalente, enquanto outra parte corresponde a análises adicionais e tabelas consolidadas.
 
----
-
 ## 9. Validação e reprodutibilidade
 
 Na revisão da primeira entrega, os cálculos do notebook foram comparados com os resultados dos scripts existentes e com os arquivos MATLAB originais.
@@ -571,8 +563,6 @@ Portanto, os resultados desta primeira entrega são predominantemente descritivo
 
 Também devem ser consideradas a necessidade de confirmação da unidade física do canal de vibração e a interpretação detalhada das configurações experimentais do dataset.
 
----
-
 ## 10. Próximas etapas
 
 O projeto prevê a continuidade para a classificação supervisionada de condições de hélices.
@@ -591,8 +581,6 @@ Essa etapa deverá considerar:
 
 Essas atividades representam a continuidade planejada e não devem ser confundidas com resultados já obtidos na primeira entrega.
 
----
-
 ## 11. Referências
 
 **Universidade Federal de Pernambuco.** Projeto de Sinais e Sistemas — CIN0020. Documento de orientação da disciplina.
@@ -601,9 +589,3 @@ Essas atividades representam a continuidade planejada e não devem ser confundid
 
 - [Acessar o dataset no Mendeley Data](https://data.mendeley.com/datasets/xkvfjmm8zg/1)
 - [DOI: 10.17632/xkvfjmm8zg.1](https://doi.org/10.17632/xkvfjmm8zg.1)
-
----
-
-**Universidade Federal de Pernambuco — Centro de Informática**  
-**CIN0020 — Sinais e Sistemas | 2026.2**
-
