@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.mat
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
